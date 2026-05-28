@@ -141,3 +141,9 @@ El diseño actual provee una base sólida y bien instrumentada para el flujo de 
 3. Conservar validaciones alineadas al comportamiento real del endpoint público para evitar falsos fallos.
 4. Monitorear el p(99) en ejecuciones futuras como indicador temprano de degradación en la cola de latencia, dado que puede superar el p(95) de forma significativa bajo condiciones de red variables.
 5. Si se requiere reproducibilidad completa del SLA en cualquier condición, ejecutar la prueba sobre un entorno controlado o una API propia en lugar de un servicio público compartido.
+
+## Anexos
+
+![alt text](./img/image.png)
+![alt text](./img/image-1.png)
+![alt text](./img/image-2.png)
