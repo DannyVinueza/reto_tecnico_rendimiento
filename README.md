@@ -16,7 +16,7 @@ Por eso, este repo sirve tanto para validar el script como para evidenciar si el
 
 ## Ejercicio 2
 
-[Ver documento InformeResultados.doc](https://docs.google.com/document/d/11bgOXNMNX_UzazduC5fuLM21YnCRTrJPV3cA6dJodFQ/edit?usp=sharing)
+[Ver documento InformeResultados.doc](https://docs.google.com/document/d/1QfD2pUB10qNyRxbUcKFkGARjeNWvgm7pibBHyEeZihc/edit?usp=sharing)
 
 ## Objetivo
 
